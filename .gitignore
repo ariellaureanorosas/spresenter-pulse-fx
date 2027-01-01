@@ -26,3 +26,7 @@ npm-debug.log*
 !.vscode/extensions.json
 !.vscode/settings.json
 .idea/
+
+# Saídas de verificação locais
+verify-out.txt
+*.out.txt
