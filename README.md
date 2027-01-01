@@ -1,41 +1,19 @@
-<h1 align="center">Pulse FX</h1>
-
 <p align="center">
-  <a href="https://github.com/ariellaureanorosas/spresenter-pulse-fx/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/ariellaureanorosas/spresenter-pulse-fx/ci.yml?branch=main&style=flat-square&label=CI" /></a>
-  <a href="https://github.com/ariellaureanorosas/spresenter-pulse-fx/releases"><img alt="Última versão" src="https://img.shields.io/github/v/release/ariellaureanorosas/spresenter-pulse-fx?style=flat-square&label=release" /></a>
-  <a href="LICENSE"><img alt="Licença: MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-22d3ee?style=flat-square" /></a>
-  <a href="manifest.json"><img alt="Spresenter 0.3.50+" src="https://img.shields.io/badge/Spresenter-0.3.50%2B-8b5cf6?style=flat-square" /></a>
-  <a href="https://discord.gg/RzTUDq6cc2"><img alt="Discord" src="https://img.shields.io/badge/Discord-Spresenter-5865F2?style=flat-square" /></a>
+  <img src="docs/assets/readme-hero.svg" alt="spresenter-pulse-fx" width="100%" />
 </p>
 
 <p align="center">
-  <b>Efeitos de luz ao vivo para o Spresenter.</b><br />
-  <sub>Um flash, uma piscada ou uma respiração suave projetados por cima da saída, com controle de intensidade, cor, geometria e uma trava de segurança de frequência.</sub>
+  <a href="https://github.com/ariellaureanorosas/spresenter-pulse-fx/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/ariellaureanorosas/spresenter-pulse-fx/ci.yml?branch=main&style=flat-square&label=CI" /></a> <a href="https://github.com/ariellaureanorosas/spresenter-pulse-fx/releases"><img alt="Release" src="https://img.shields.io/github/v/release/ariellaureanorosas/spresenter-pulse-fx?style=flat-square&label=release" /></a> <a href="LICENSE"><img alt="licen%C3%A7a" src="https://img.shields.io/badge/licen%C3%A7a-MIT-22d3ee?style=flat-square" /></a> <img alt="Spresenter" src="https://img.shields.io/badge/Spresenter-0.3.50%2B-8b5cf6?style=flat-square" />
 </p>
 
 <p align="center">
-  <img src="docs/media/hero.png" alt="Pulse FX — efeitos de luz ao vivo para o Spresenter" width="860">
+  <a href="#destaques">Destaques</a> · <a href="#instalação">Instalação</a> · <a href="#como-usar">Como usar</a> · <a href="#automação">Automação</a> · <a href="#desenvolvimento">Desenvolvimento</a>
 </p>
 
-<p align="center">
-  <a href="#destaques">Destaques</a> ·
-  <a href="#instalação">Instalação</a> ·
-  <a href="#como-usar">Como usar</a> ·
-  <a href="#automação">Automação</a> ·
-  <a href="#bitfocus-companion">Companion</a> ·
-  <a href="#desenvolvimento">Desenvolvimento</a> ·
-  <a href="#documentação">Documentação</a> ·
-  <a href="#solução-de-problemas">Solução de problemas</a>
-</p>
+| **179**<br><sub>testes</sub> | **85,2%**<br><sub>cobertura de linhas</sub> | **3 Hz**<br><sub>trava de segurança</sub> | **MIT**<br><sub>licença</sub> |
+| :---: | :---: | :---: | :---: |
 
-> Compatível com Spresenter **0.3.50** ou superior.
-> Plugin **comunitário e não oficial**, mantido por Ariel Laureano Rosas.
-> Dúvidas de uso: [Discord do Spresenter](https://discord.gg/RzTUDq6cc2).
-
-O plugin é composto por duas threads, como a documentação do Spresenter exige:
-a lógica roda isolada, sem DOM, e o painel React apenas envia intenções e
-desenha o estado autoritativo devolvido por ela. Toda a animação acontece no
-navegador da saída com CSS `@keyframes`; nenhum frame trafega por IPC.
+---
 
 ## Destaques
 
