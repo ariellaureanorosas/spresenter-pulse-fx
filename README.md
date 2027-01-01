@@ -13,6 +13,9 @@
 | **179**<br><sub>testes</sub> | **85,2%**<br><sub>cobertura de linhas</sub> | **3 Hz**<br><sub>trava de segurança</sub> | **MIT**<br><sub>licença</sub> |
 | :---: | :---: | :---: | :---: |
 
+> [!TIP]
+> Comece pela **prévia local**: ajuste cor, geometria e intensidade sem tocar na saída ao vivo.
+
 ---
 
 ## Destaques
@@ -28,6 +31,16 @@
 | **Tela cheia** | A cor cobre a saída inteira. |
 | **Vinheta** | Gradiente radial que preserva o centro e fecha as bordas. |
 | **Moldura** | Sombra interna (`box-shadow` inset) com espessura e suavização. |
+
+## Como funciona
+
+```mermaid
+flowchart LR
+  A[Painel] --> B[Motor de efeitos]
+  B --> C{Trava 3 Hz}
+  C -->|liberado| D[Overlay na saída]
+  E[Companion / Automação] --> B
+```
 
 ## Requisitos
 
