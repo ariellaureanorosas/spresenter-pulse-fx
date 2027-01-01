@@ -5,6 +5,19 @@ Todas as mudanças notáveis deste projeto são documentadas aqui.
 O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o
 projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [Não publicado]
+
+### Adicionado
+
+- Testes dos componentes primitivos da UI (campos, seletores, diálogo de
+  confirmação e toasts), elevando a cobertura exigida no CI para 80% de
+  linhas/statements/funções e 72% de branches.
+
+### Removido
+
+- `verify-out.txt`, saída local de verificação que tinha sido commitada por
+  engano; o padrão `*.out.txt` entrou no `.gitignore`.
+
 ## [1.4.3] - 2026-11-04
 
 ### Adicionado
