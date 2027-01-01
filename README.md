@@ -1,24 +1,32 @@
-# Pulse FX
+<h1 align="center">Pulse FX</h1>
 
-<p>
-  <a href="https://github.com/ariellaureanorosas/spresenter-pulse-fx/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/ariellaureanorosas/spresenter-pulse-fx/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="https://github.com/ariellaureanorosas/spresenter-pulse-fx/releases"><img alt="Última versão" src="https://img.shields.io/github/v/release/ariellaureanorosas/spresenter-pulse-fx?label=release"></a>
-  <a href="LICENSE"><img alt="Licença: MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-22d3ee"></a>
-  <a href="manifest.json"><img alt="Spresenter 0.3.50+" src="https://img.shields.io/badge/Spresenter-0.3.50%2B-8b5cf6"></a>
-  <a href="https://discord.gg/RzTUDq6cc2"><img alt="Discord" src="https://img.shields.io/badge/Discord-Spresenter-5865F2"></a>
+<p align="center">
+  <a href="https://github.com/ariellaureanorosas/spresenter-pulse-fx/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/ariellaureanorosas/spresenter-pulse-fx/ci.yml?branch=main&style=flat-square&label=CI" /></a>
+  <a href="https://github.com/ariellaureanorosas/spresenter-pulse-fx/releases"><img alt="Última versão" src="https://img.shields.io/github/v/release/ariellaureanorosas/spresenter-pulse-fx?style=flat-square&label=release" /></a>
+  <a href="LICENSE"><img alt="Licença: MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-22d3ee?style=flat-square" /></a>
+  <a href="manifest.json"><img alt="Spresenter 0.3.50+" src="https://img.shields.io/badge/Spresenter-0.3.50%2B-8b5cf6?style=flat-square" /></a>
+  <a href="https://discord.gg/RzTUDq6cc2"><img alt="Discord" src="https://img.shields.io/badge/Discord-Spresenter-5865F2?style=flat-square" /></a>
 </p>
 
-**Efeitos de luz ao vivo para o Spresenter.** Um flash, uma piscada ou uma
-respiração suave projetados por cima da saída, com controle de intensidade,
-cor, geometria e uma trava de segurança de frequência.
+<p align="center">
+  <b>Efeitos de luz ao vivo para o Spresenter.</b><br />
+  <sub>Um flash, uma piscada ou uma respiração suave projetados por cima da saída, com controle de intensidade, cor, geometria e uma trava de segurança de frequência.</sub>
+</p>
 
 <p align="center">
   <img src="docs/media/hero.png" alt="Pulse FX — efeitos de luz ao vivo para o Spresenter" width="860">
 </p>
 
-[Instalação](#instalação) · [Como usar](#como-usar) · [Automação](#automação) ·
-[Desenvolvimento](#desenvolvimento) · [Documentação](#documentação) ·
-[Solução de problemas](#solução-de-problemas)
+<p align="center">
+  <a href="#destaques">Destaques</a> ·
+  <a href="#instalação">Instalação</a> ·
+  <a href="#como-usar">Como usar</a> ·
+  <a href="#automação">Automação</a> ·
+  <a href="#bitfocus-companion">Companion</a> ·
+  <a href="#desenvolvimento">Desenvolvimento</a> ·
+  <a href="#documentação">Documentação</a> ·
+  <a href="#solução-de-problemas">Solução de problemas</a>
+</p>
 
 > Compatível com Spresenter **0.3.50** ou superior.
 > Plugin **comunitário e não oficial**, mantido por Ariel Laureano Rosas.
@@ -28,6 +36,8 @@ O plugin é composto por duas threads, como a documentação do Spresenter exige
 a lógica roda isolada, sem DOM, e o painel React apenas envia intenções e
 desenha o estado autoritativo devolvido por ela. Toda a animação acontece no
 navegador da saída com CSS `@keyframes`; nenhum frame trafega por IPC.
+
+## Destaques
 
 | Modo | Comportamento |
 |---|---|
@@ -99,7 +109,7 @@ de licença. Alterações em `src/` são recompiladas para `dist/` pelos watches
 **Não selecione a raiz do repositório.** O instalador copia a pasta inteira:
 `node_modules/`, `.git/` e `docs/` vão junto, e a próxima reinstalação pode
 falhar com `EPERM` porque o Windows não consegue remover a pasta antiga. Se já
-instalou assim, veja [Solução de problemas](#falha-ao-copiar-arquivos--eperm-ao-instalar).
+instalou assim, veja [Solução de problemas](#solução-de-problemas).
 
 Se preferir um build único:
 
@@ -308,6 +318,20 @@ sdk/                   SDK oficial vendorizado (0.5.0) + checksum
 
 O mapa de módulos detalhado e as decisões de arquitetura estão em
 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
+### Qualidade
+
+- **179 testes** automatizados (Vitest), com **85,2% de cobertura de linhas**
+  e limites mínimos exigidos no CI — a cobertura não pode regredir sem o
+  build falhar.
+- CI com formatação, lint (Biome), typecheck, testes com cobertura, auditoria
+  de dependências, build e empacotamento, em Node 22 e 24.
+- Análise de segurança com CodeQL, revisão de dependências em todo pull
+  request e atualizações automáticas via
+  [Dependabot](.github/dependabot.yml).
+- Histórico de versões no [CHANGELOG.md](CHANGELOG.md); como contribuir em
+  [CONTRIBUTING.md](CONTRIBUTING.md) e relato de vulnerabilidades em
+  [SECURITY.md](SECURITY.md).
 
 ## Documentação
 
